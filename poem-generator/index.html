@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One-Click Poem Generator</title>
+<meta name="description" content="Generate a brand new poem instantly with a single click.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+
+  <main class="card">
+    <h1>✒️ Poem Generator</h1>
+    <p class="subtitle">One click. One poem. Every time different.</p>
+
+    <button id="generateBtn" class="generate-btn">✨ Generate Poem</button>
+
+    <section id="poemContainer" class="poem-container hidden" aria-live="polite">
+      <h2 id="poemTitle" class="poem-title"></h2>
+      <pre id="poemText" class="poem-text"></pre>
+      <div class="actions">
+        <button id="copyBtn" class="icon-btn">📋 Copy</button>
+        <button id="downloadBtn" class="icon-btn">⬇️ Download</button>
+        <button id="shareBtn" class="icon-btn">🔗 Share</button>
+      </div>
+    </section>
+
+    <p class="hint" id="hint">Press the button above to write your first poem.</p>
+  </main>
+
+  <footer class="footer">
+    Made with words, whitespace, and a little bit of randomness.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
